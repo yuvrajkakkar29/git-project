@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Copper Hearth - Restaurant Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input type="radio" name="page" id="tab-home" checked>
+  <input type="radio" name="page" id="tab-menu">
+  <input type="radio" name="page" id="tab-contact">
+  <div class="page-frame">
+    <header class="nav">
+      <div class="brand">The Copper Hearth</div>
+      <nav class="nav-links">
+        <label for="tab-home">Home</label>
+        <label for="tab-menu">Menu</label>
+        <label for="tab-contact">Contact &amp; Reserve</label>
+      </nav>
+    </header>
+    <main>
+      <section class="page page-home">
+        <div class="hero">
+          <div>
+            <span class="tag">Wood-Fired &amp; Slow-Cooked</span>
+            <h1>Warm comfort food, cooked the slow way.</h1>
+            <p>
+              Small-batch curries simmered in copper pots, fresh tandoori breads straight from the fire,
+              and simple flavours made for unhurried dinners with friends and family.
+            </p>
+            <label for="tab-menu" class="btn">Explore Today's Full Menu</label>
+          </div>
+          <figure class="polaroid">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRqowqtyRH_MjIEXn7iXOq7l5LhajXdfnt1gBvnDUDLGo7YUupT1S1VEA_oAfcRs5z8jenUWTBtt3u5TEo"
+              alt="Warm open kitchen interior with hearth oven and wooden counter">
+            <figcaption>Evening service at our open kitchen</figcaption>
+          </figure>
+        </div>
+        <div class="story-grid">
+          <div class="story-box">
+            <h3>Whole Spices</h3>
+            <p>Every masala blend is roasted and ground in small batches each morning before service begins.</p>
+          </div>
+          <div class="story-box">
+            <h3>Clay Oven Breads</h3>
+            <p>Our dough rests overnight and is stretched by hand right when your order reaches the kitchen.</p>
+          </div>
+          <div class="story-box">
+            <h3>Copper Handi</h3>
+            <p>Slow simmering gives our gravies a rich, smoky depth without needing heavy shortcuts.</p>
+          </div>
+        </div>
+        <h2 class="section-title">Fresh from Our Kitchen</h2>
+        <div class="gallery">
+          <figure class="polaroid">
+            <img
+              src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQIWO8-boUnMquAL9QzrD3EgEgQPZ9rfm2Z7_3J3860e_7kQGy0_qlNUTjQiz92qD1sl2PCZjk1KVqWdew"
+              alt="Creamy butter chicken curry served in a copper bowl with paratha">
+            <figcaption>Butter chicken in a copper bowl</figcaption>
+          </figure>
+          <figure class="polaroid tilt-right">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSJqBWjMWtLR5ILy5kp22Ny7pKjp0k-mFewmjzc6SWYzQmobuBol1qlaL7ZBG15x7aqYqVfBhmEcbEXs9U"
+              alt="Tandoori paneer tikka platter with roasted peppers and onion">
+            <figcaption>Charred tandoori paneer tikka</figcaption>
+          </figure>
+          <figure class="polaroid">
+            <img
+              src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSsylm17ZJUkpTvatDFcg_lx_WepjJaCw2YRMKMT337i_6PbaEx5D4KoWYTpTjGONRSvHRXDVRkfog1npk"
+              alt="Soft gulab jamun soaked in warm sugar syrup in a bowl">
+            <figcaption>Warm gulab jamun in syrup</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="page page-menu">
+        <div class="menu-header">
+          <h2>Our Kitchen Menu</h2>
+          <p>Freshly prepared to order &middot; Prices in INR (&#8377;)</p>
+        </div>
+        <div class="menu-section">
+          <h3 class="section-title">Starters &amp; Small Plates</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Tandoori Paneer Tikka</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;320</span>
+              </div>
+              <p class="item-desc">Cottage cheese marinated in hung curd, roasted cumin, and charred with peppers.</p>
+              <span class="chef-note">Chef's Pick</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Crispy Corn Chaat</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;240</span>
+              </div>
+              <p class="item-desc">Golden sweet corn tossed with chopped onions, green chillies, and fresh lime.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Murgh Malai Kebab</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;390</span>
+              </div>
+              <p class="item-desc">Tender chicken morsels glazed in cream, white pepper, and green cardamom.</p>
+              <span class="chef-note">House Favourite</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Dahi Ke Kebab</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;290</span>
+              </div>
+              <p class="item-desc">Crisp golden patties filled with spiced hung yogurt and fresh coriander.</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-section">
+          <h3 class="section-title">Mains from the Copper Pot</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Copper Hearth Dal Makhani</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;360</span>
+              </div>
+              <p class="item-desc">Black lentils slow-cooked overnight with tomato puree, white butter, and cream.</p>
+              <span class="chef-note">12-Hour Simmer</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Old-Style Butter Chicken</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;490</span>
+              </div>
+              <p class="item-desc">Smoky tandoor-roasted chicken folded into a silky spiced tomato gravy.</p>
+              <span class="chef-note">Signature Dish</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Kadhai Paneer</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;380</span>
+              </div>
+              <p class="item-desc">Paneer cubes cooked with cracked coriander seeds, bell peppers, and ginger juliennes.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Yellow Dal Tadka</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;280</span>
+              </div>
+              <p class="item-desc">Comforting split lentils tempered with ghee, roasted garlic, and whole red chillies.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Mutton Rogan Josh</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;560</span>
+              </div>
+              <p class="item-desc">Braised bone-in mutton simmered gently with Kashmiri chilli, fennel, and whole spices.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Amritsari Chole</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;310</span>
+              </div>
+              <p class="item-desc">Hearty chickpeas cooked dark with roasted anardana, tea leaves, and black cardamom.</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-section">
+          <h3 class="section-title">Breads &amp; Rice</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Garlic Butter Naan</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;95</span>
+              </div>
+              <p class="item-desc">Soft leavened flatbread topped with minced garlic, coriander, and brushed butter.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Laccha Paratha</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;85</span>
+              </div>
+              <p class="item-desc">Multi-layered whole wheat bread baked flaky and crisp inside the clay oven.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Tandoori Roti</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;45</span>
+              </div>
+              <p class="item-desc">Simple whole wheat flatbread, served plain or lightly brushed with desi ghee.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Jeera Basmati Rice</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;210</span>
+              </div>
+              <p class="item-desc">Long-grain basmati steamed with toasted cumin seeds and fresh coriander leaves.</p>
+            </div>
+          </div>
+        </div>
+        <div class="menu-section">
+          <h3 class="section-title">Desserts &amp; Drinks</h3>
+          <div class="menu-grid">
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Warm Gulab Jamun</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;180</span>
+              </div>
+              <p class="item-desc">Two soft khoya dumplings soaked in light cardamom and rose-water syrup.</p>
+              <span class="chef-note">Served Warm</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Kesariya Phirni</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;200</span>
+              </div>
+              <p class="item-desc">Chilled ground rice pudding infused with saffron strands and crushed pistachios.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Sweet Kulhad Lassi</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;140</span>
+              </div>
+              <p class="item-desc">Thick churned Punjabi yogurt served chilled in an earthen clay cup.</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-row">
+                <span class="item-name">Fresh Mint Nimbu Soda</span>
+                <span class="dots"></span>
+                <span class="item-price">&#8377;110</span>
+              </div>
+              <p class="item-desc">Sparkling lime cooler with crushed mint leaves and a pinch of black salt.</p>
+            </div> </div>
+        </div>
+      </section>
+      <section class="page page-contact">
+        <div class="contact-grid">
+          <div class="calling-card">
+            <h2>Visit The Copper Hearth</h2>
+            <p><strong>Address:</strong> Shop 14, Main Market, Sarabha Nagar, Ludhiana, Punjab</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Email:</strong> hello@copperhearth.in</p>
+            <p><strong>Opening Hours:</strong> Monday to Sunday, 12:00 PM – 11:00 PM</p>
+            <p><strong>Parking:</strong> Street and market parking available right outside.</p>
+            <p>For groups larger than 8 guests, please call us a day in advance so we can arrange tables together.</p>
+          </div>
+          <form class="reserve-form" action="#" method="post">
+            <h2>Reserve a Table</h2>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" required>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date &amp; Time</label>
+              <input type="datetime-local" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests">
+                <option value="2">2 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8 Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="notes">Special Requests</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Birthday table, less spicy, window seat..."></textarea>
+            </div>
+            <button type="submit" class="btn">Book Table</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>The Copper Hearth &middot; Sarabha Nagar, Ludhiana &middot; Open Daily, 12:00 PM – 11:00 PM</p>
+    </footer>
+  </div>
+</body>
+</html>
